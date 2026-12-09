@@ -1,0 +1,23 @@
+{
+  "name": "kamal-saini-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Kamal Saini built with Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "nodejs",
+    "express",
+    "kamal-saini"
+  ],
+  "author": "Kamal Saini",
+  "license": "MIT",
+  "dependencies": {
+    "all": "^0.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

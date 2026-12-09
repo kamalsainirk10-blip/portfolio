@@ -1,0 +1,90 @@
+{
+  "owner": {
+    "name": "Kamal Saini",
+    "headline": "Developer building clean, accessible web experiences and practical software.",
+    "intro": "I work with foundational web technologies and core programming languages—HTML, CSS, JavaScript, C, and Python—to create responsive, reliable applications.",
+    "bio": "I am a developer focused on building a strong foundation in web development and programming. I enjoy turning ideas into clean, user-friendly interfaces and writing structured, maintainable code. (Placeholder: confirm personal biography, education, and location details before public launch.)",
+    "focus": "Currently focused on strengthening full-stack web fundamentals with Node.js and Express.js, responsive UI design, and practical problem solving in Python and C.",
+    "location": "Location not yet specified",
+    "education": "Education details not yet specified"
+  },
+  "skills": [
+    {
+      "category": "Web Development",
+      "description": "Building semantic, responsive, and accessible user interfaces.",
+      "items": [
+        { "name": "HTML", "note": "Semantic markup, accessibility, and SEO structure" },
+        { "name": "CSS", "note": "Responsive layouts with Flexbox, Grid, and custom properties" },
+        { "name": "JavaScript", "note": "Interactive UI, DOM manipulation, and asynchronous APIs" }
+      ]
+    },
+    {
+      "category": "Programming Languages",
+      "description": "Core programming fundamentals, logic, and scripting.",
+      "items": [
+        { "name": "C", "note": "Structured programming, memory fundamentals, and algorithms" },
+        { "name": "Python", "note": "Scripting, problem solving, and backend logic" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio-ai-assistant",
+      "title": "Personal Portfolio & AI Q&A",
+      "summary": "A responsive developer portfolio built with Node.js, Express.js, and a grounded AI conversation interface.",
+      "problem": "Visitors and recruiters need a fast, clear way to explore skills and ask questions without sifting through long pages.",
+      "solution": "Designed a calm, accessible interface paired with an Express backend that serves portfolio data and answers questions strictly from approved content.",
+      "features": [
+        "Responsive Seaglass Kiss design system",
+        "Grounded AI Conversation with suggested prompts",
+        "Validated contact form with spam protection"
+      ],
+      "stack": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"],
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "python-cli-utilities",
+      "title": "Python Problem-Solving & CLI Utilities",
+      "summary": "A collection of small command-line scripts focused on automation, text processing, and algorithmic practice.",
+      "problem": "Repetitive file and data tasks can be slow when done manually.",
+      "solution": "Built lightweight Python scripts with clear CLI arguments and input validation.",
+      "features": [
+        "Modular, readable Python functions",
+        "Input validation and error handling",
+        "Reusable utility patterns"
+      ],
+      "stack": ["Python"],
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "c-data-structures",
+      "title": "C Programming Fundamentals",
+      "summary": "Implementations of core data structures and algorithmic exercises in C.",
+      "problem": "Understanding how memory, pointers, and data structures work under the hood.",
+      "solution": "Implemented foundational structures and sorting/searching routines from scratch in C.",
+      "features": [
+        "Clean, well-commented C code",
+        "Focus on memory safety and edge cases",
+        "Console-based test cases"
+      ],
+      "stack": ["C"],
+      "githubUrl": "",
+      "liveUrl": ""
+    }
+  ],
+  "contact": {
+    "email": "kamal.saini@example.com",
+    "note": "Placeholder email — update with Kamal's verified email and social links before launch.",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+    ]
+  },
+  "suggestedPrompts": [
+    "Which technologies does Kamal use?",
+    "Show me the projects",
+    "How can I contact Kamal?"
+  ]
+}
